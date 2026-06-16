@@ -119,7 +119,7 @@
   "learning.outline.start": "Iniciar curso",
   "learning.outline.startBlurb": "Comece seu curso hoje",
   "learning.outline.tools": "Ferramentas do Curso",
-  "learning.outline.upgradeButton": "",
+  "learning.outline.upgradeButton": "Atualizar ({symbol}{price})",
   "learning.outline.upgradeTitle": "Obter um certificado verificado",
   "learning.outline.welcomeMessage": "Mensagem de Boas-vindas",
   "learning.outline.welcomeMessageShowMoreButton": "Mostrar Mais",
